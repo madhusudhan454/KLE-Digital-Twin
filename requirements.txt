@@ -4,3 +4,4 @@ numpy
 pandas
 plotly
 jinja2
+six==1.17.0
